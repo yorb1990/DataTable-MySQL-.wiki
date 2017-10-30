@@ -1,6 +1,6 @@
 Objeto DataTable versión java
 * Es versatil
-* DataTable de C3 para JAVA
+* DataTable de C# para JAVA (70%)
 * Ejecuta sentencias y procedimientos alacenados y obten el resultado en JSON
 * Manipula los datos
 EJEMPLO DE FOR EN DATASET
